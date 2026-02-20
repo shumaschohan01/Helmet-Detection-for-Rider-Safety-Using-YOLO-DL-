@@ -13,8 +13,8 @@ st.set_page_config(page_title="Helmet Detection AI", page_icon="⛑️", layout=
 # ------------------------
 # 2. Download model if not exists
 # ------------------------
-MODEL_URL = "https://huggingface.co/ShumasChohan/Helmet-Detection/resolve/main/Helmetbest.pt"
-MODEL_PATH = "Helmetbest.pt"
+MODEL_URL = "https://huggingface.co/ShumasChohan/Pistol-Detection/resolve/main/Pistol.pt"
+MODEL_PATH = "Pistol.pt"
 
 if not os.path.exists(MODEL_PATH):
     with st.spinner("Downloading model..."):
